@@ -1,0 +1,5 @@
+# System Python, tested with 3.12. Blender uses its own bundled Python.
+numpy>=1.26.4,<3
+scipy>=1.12,<2
+Pillow>=10.2,<13
+opencv-python-headless>=4.10,<6
